@@ -1,0 +1,46 @@
+{
+  "训练时间(秒)": 0.35,
+  "训练集大小": 621,
+  "验证集大小": 133,
+  "最优轮数": 103,
+  "模型参数": {
+    "colsample_bytree": 0.8,
+    "learning_rate": 0.05,
+    "max_depth": 6,
+    "min_child_weight": 3,
+    "n_estimators": 500,
+    "reg_alpha": 0.1,
+    "reg_lambda": 1.0,
+    "subsample": 0.8
+  },
+  "验证集指标": {
+    "RMSE": 101.2047,
+    "MAE": 51.9583,
+    "R2": 0.9659
+  },
+  "特征列表": [
+    "ghi",
+    "temperature_c",
+    "wind_speed",
+    "tcc",
+    "hour",
+    "month",
+    "dayofweek",
+    "is_daytime",
+    "hour_sin",
+    "hour_cos",
+    "month_sin",
+    "month_cos",
+    "solar_sin",
+    "ghi_lag_1h",
+    "ghi_roll3_mean",
+    "ghi_roll6_max",
+    "ghi_x_solar",
+    "pv_lag_1h",
+    "pv_lag_2h",
+    "pv_lag_24h",
+    "pv_roll3_mean",
+    "pv_roll6_mean",
+    "pv_roll3_std"
+  ]
+}
